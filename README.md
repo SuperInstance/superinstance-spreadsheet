@@ -29,6 +29,8 @@ That's it. Opens in any browser. Works offline.
 
 See [QUICKSTART.md](QUICKSTART.md) for the 30-second tour.
 
+The Python library `si-superinstance` (`pip install si-superinstance`) lives in [`python/`](python/).
+
 ## 🧠 Formula Functions
 
 The magic is in the formula bar. Type any of these and press Enter:
