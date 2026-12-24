@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "si-superinstance"
+version = "0.1.2"
+description = "Exhaustive ternary strategy search — the spreadsheet moment for AI decisions"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "SuperInstance"}]
+keywords = ["ternary", "evolution", "strategy", "decision", "exhaustive-search", "agent"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/SuperInstance/superinstance-spreadsheet"
+
+[tool.setuptools.packages.find]
+where = ["src"]
